@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>FormReplay Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8f5;
+      --surface: rgba(255, 255, 255, 0.84);
+      --text: #17201d;
+      --muted: #59645f;
+      --line: #d8ded9;
+      --accent: #0f735f;
+      --glow: rgba(76, 213, 169, 0.18);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 85% 5%, var(--glow), transparent 34%), var(--bg);
+      color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 64px 0 80px; }
+    header { margin-bottom: 32px; }
+    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { margin: 8px 0 10px; font-size: clamp(2.25rem, 8vw, 4.5rem); line-height: .98; letter-spacing: -.055em; }
+    .lede { max-width: 620px; color: var(--muted); font-size: 1.12rem; }
+    article { padding: clamp(24px, 6vw, 48px); border: 1px solid var(--line); border-radius: 28px; background: var(--surface); box-shadow: 0 24px 70px rgba(20, 40, 33, .08); }
+    section + section { margin-top: 34px; padding-top: 28px; border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 10px; font-size: 1.22rem; letter-spacing: -.02em; }
+    p { margin: 0; }
+    p + p { margin-top: 12px; }
+    .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 22px 0 0; }
+    .fact { padding: 16px; border: 1px solid var(--line); border-radius: 16px; }
+    .fact strong { display: block; color: var(--accent); }
+    footer { margin-top: 24px; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 560px) { main { padding-top: 36px; } .facts { grid-template-columns: 1fr; } article { border-radius: 22px; } }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0d1210; --surface: rgba(25, 32, 29, .9); --text: #edf4f0; --muted: #aab6b0; --line: #34403a; --accent: #72e2bd; --glow: rgba(52, 187, 144, .17); }
+      article { box-shadow: 0 24px 70px rgba(0, 0, 0, .28); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">FormReplay · Privacy</div>
+      <h1>Your replay stays with you.</h1>
+      <p class="lede">FormReplay is a local delayed-camera utility. Its developer designed it without accounts, uploads, tracking, or behavioral measurement.</p>
+      <div class="facts" aria-label="Privacy summary">
+        <div class="fact"><strong>No account</strong>Open the app and practice.</div>
+        <div class="fact"><strong>No uploads</strong>Camera video remains local.</div>
+        <div class="fact"><strong>No tracking</strong>No cross-app or cross-site profiling.</div>
+        <div class="fact"><strong>No analytics</strong>No usage analytics or advertising SDKs.</div>
+      </div>
+    </header>
+
+    <article>
+      <section>
+        <h2>Data the developer collects</h2>
+        <p>No account is required. The developer does not collect personal data, usage data, identifiers, diagnostics, camera content, or purchase-payment details through FormReplay.</p>
+        <p>FormReplay does not track you and does not use analytics, advertising, cookies, or third-party data services.</p>
+      </section>
+
+      <section>
+        <h2>Camera processing and local files</h2>
+        <p>FormReplay does not upload camera video. Camera frames are processed on your device to create the delayed view.</p>
+        <p>The app writes temporary H.264 segments into app-owned local temporary storage while a replay session is active. Normal stop and error cleanup delete temporary segments.</p>
+        <p>If FormReplay terminates unexpectedly, stale app-owned run directories may remain in iOS temporary storage until the next replay starts, when FormReplay removes them. iOS may also reclaim temporary storage.</p>
+        <p>FormReplay does not provide a permanent recording library or upload service.</p>
+      </section>
+
+      <section>
+        <h2>FormReplay Pro</h2>
+        <p>FormReplay uses StoreKit to read whether the App Store account has the FormReplay Pro entitlement. Apple handles payment processing, purchase history, authentication, and refunds under Apple’s own terms and privacy practices.</p>
+        <p>The developer does not retain personal or payment data. The app uses only the local entitlement result needed to unlock Pro features.</p>
+      </section>
+
+      <section>
+        <h2>Your choices</h2>
+        <p>You can deny or revoke camera permission in iPhone Settings. Without camera access, live delayed replay is unavailable. Because FormReplay has no developer account or server-side user record, there is no developer-held account data to access or delete.</p>
+      </section>
+
+      <section>
+        <h2>Policy changes</h2>
+        <p>If FormReplay’s data practices change, this policy must be updated before the changed version is distributed. The App Store listing should identify the current policy for the installed release.</p>
+      </section>
+    </article>
+
+    <footer>Effective August 30, 2026 · FormReplay Privacy</footer>
+  </main>
+</body>
+</html>
