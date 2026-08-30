@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>FormReplay Terms of Use</title>
+  <style>
+    :root { color-scheme: light dark; --paper: #fbfaf6; --ink: #1e211f; --muted: #656a67; --rule: #d9d7cf; --accent: #146e5d; --note: #e8f3ed; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.72 Georgia, "Times New Roman", serif; }
+    main { width: min(740px, calc(100% - 32px)); margin: 0 auto; padding: 64px 0 88px; }
+    header { padding-bottom: 28px; border-bottom: 1px solid var(--rule); }
+    .eyebrow { color: var(--accent); font: 750 .76rem/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: .13em; text-transform: uppercase; }
+    h1 { margin: 10px 0 12px; font-size: clamp(2.5rem, 9vw, 5.25rem); line-height: .95; letter-spacing: -.045em; }
+    .summary { max-width: 650px; color: var(--muted); font-size: 1.08rem; }
+    article { counter-reset: terms; }
+    section { padding: 30px 0; border-bottom: 1px solid var(--rule); }
+    h2 { margin: 0 0 10px; font: 720 1.06rem/1.3 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; letter-spacing: -.01em; }
+    h2::before { counter-increment: terms; content: counter(terms, decimal-leading-zero) "  "; color: var(--accent); }
+    p { margin: 0; }
+    p + p { margin-top: 12px; }
+    .note { margin-top: 26px; padding: 20px 22px; border-radius: 16px; background: var(--note); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: .94rem; }
+    footer { margin-top: 26px; color: var(--muted); font: .88rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    @media (max-width: 560px) { main { padding-top: 38px; } section { padding: 24px 0; } }
+    @media (prefers-color-scheme: dark) { :root { --paper: #101210; --ink: #f0f1ed; --muted: #abb0ac; --rule: #3a3d39; --accent: #72dfbc; --note: #172a23; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">FormReplay · Terms</div>
+      <h1>Terms of Use</h1>
+      <p class="summary">These terms govern use of FormReplay, a local delayed-camera utility for movement review.</p>
+    </header>
+
+    <article>
+      <section>
+        <h2>Using FormReplay</h2>
+        <p>You may use FormReplay for lawful personal practice and movement review. You are responsible for positioning and operating the device safely, respecting people nearby, and obtaining any permission needed before placing another person in the camera view.</p>
+        <p>FormReplay is a replay aid, not professional coaching, medical advice, safety monitoring, or an assessment of technique.</p>
+      </section>
+
+      <section>
+        <h2>Local camera processing</h2>
+        <p>The app processes camera frames and temporary replay segments on the device. Normal stop and error cleanup delete temporary segments.</p>
+        <p>If FormReplay terminates unexpectedly, stale app-owned run directories may remain in iOS temporary storage until the next replay starts, when FormReplay removes them. iOS may also reclaim temporary storage.</p>
+        <p>FormReplay does not provide a permanent recording library or upload service.</p>
+      </section>
+
+      <section>
+        <h2>FormReplay Pro</h2>
+        <p>FormReplay Pro is a one-time, non-consumable purchase made through Apple. It unlocks the Pro features available in the purchased version of the app and is tied to the App Store account used to buy it.</p>
+        <p>Use Restore Purchases on an eligible device while signed in to the purchasing App Store account. Availability of the App Store, purchase authentication, family features, and account access are controlled by Apple.</p>
+      </section>
+
+      <section>
+        <h2>Payments and refunds</h2>
+        <p>Apple processes the transaction and applies its billing terms. Refunds are handled by Apple and are subject to Apple’s eligibility rules and process. The FormReplay developer does not receive or retain your payment-card details.</p>
+      </section>
+
+      <section>
+        <h2>Availability and responsibility</h2>
+        <p>FormReplay is provided as is and as available. Reasonable care is taken in developing the app, but uninterrupted operation, compatibility with every device or environment, and suitability for a particular training outcome are not guaranteed.</p>
+        <p>To the extent permitted by applicable law, the developer is not responsible for indirect losses arising from use of or inability to use the app. Nothing in these terms excludes rights or remedies that cannot legally be excluded.</p>
+      </section>
+
+      <section>
+        <h2>Changes</h2>
+        <p>The app and these terms may be updated as the product changes. Materially revised terms should be presented with the applicable release. Continued use after an update means the current terms apply, subject to applicable law.</p>
+      </section>
+    </article>
+
+    <p class="note">FormReplay requires no developer account. Deleting the app removes its local app container according to iOS behavior; App Store purchase history remains associated with Apple’s account systems.</p>
+    <footer>Effective August 30, 2026 · FormReplay Terms</footer>
+  </main>
+</body>
+</html>
